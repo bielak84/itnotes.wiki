@@ -37,4 +37,6 @@
 
 `Install-Module -Name ExchangeOnlineManagement`
 
+'Connect-ExchangeOnline'
+
 `Get-MailboxDatabase | Get-MailboxStatistics | Where {$_.DisplayName -eq ""} | Format-List DisconnectReason,DisconnectDate`
